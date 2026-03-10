@@ -7,7 +7,14 @@
     "ios": "react-native run-ios",
     "lint": "eslint .",
     "start": "react-native start",
-    "test": "jest"
+    "test": "jest",
+    "build:base:ios": "node scripts/build-base-bundle.js --platform ios",
+    "build:base:android": "node scripts/build-base-bundle.js --platform android",
+    "build:sub:home": "node scripts/build-subsystem-bundle.js --name home --offset 100000",
+    "build:sub:shop": "node scripts/build-subsystem-bundle.js --name shop --offset 200000",
+    "build:sub:profile": "node scripts/build-subsystem-bundle.js --name profile --offset 300000",
+    "build:all:ios": "node scripts/build-all.js --platform ios",
+    "build:all:android": "node scripts/build-all.js --platform android"
   },
   "dependencies": {
     "react": "18.2.0",
